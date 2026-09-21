@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Devoza</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --radius: 12px;
+      --max-width: 800px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: var(--max-width); margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    header h1 { font-size: 2rem; margin: 0 0 0.25rem; }
+    header p { color: var(--muted); font-size: 0.95rem; }
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 1.75rem 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+    }
+    .card h2 { font-size: 1.15rem; margin: 0 0 0.75rem; color: var(--accent); }
+    .card p { margin: 0 0 0.75rem; color: var(--text); }
+    .card p:last-child { margin-bottom: 0; }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 2rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .card { padding: 1.25rem; }
+      header h1 { font-size: 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p>Devoza · Last updated: September 2026</p>
+    </header>
+
+    <div class="card">
+      <h2>Data Collection</h2>
+      <p>Devoza does not collect, transmit, sell, or share personal information with third parties.</p>
+      <p>When you choose to inspect or scan a page, Devoza reads the visible page structure, text labels, computed styles, accessibility signals, and media references needed to provide its UI inspection and design-system features. This information is processed locally in the browser.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data Storage</h2>
+      <p>Saved snapshots, selected-element captures, and project-library items are stored locally in the browser using Chrome Storage APIs. Devoza does not upload this information to a Devoza server.</p>
+      <p>You can remove saved library items by using the browser's extension storage controls or by removing the extension.</p>
+    </div>
+
+    <div class="card">
+      <h2>Data Sharing and Transfers</h2>
+      <p>Devoza does not share or sell page content, browsing activity, design tokens, screenshots, or exported analysis with third parties. Devoza has no remote analytics, advertising, profiling, or telemetry service.</p>
+      <p>When you explicitly open an asset or download an export, Chrome performs that user-requested action using the destination you choose.</p>
+    </div>
+
+    <div class="card">
+      <h2>Permissions</h2>
+      <p>Devoza uses browser permissions only to support its single purpose: inspecting and exporting UI information from the page you choose. Page access is requested when needed. The <code>storage</code> permission saves local project-library items, <code>downloads</code> supports user-requested downloads, and <code>scripting</code> enables the in-page inspection engine.</p>
+    </div>
+
+    <div class="card">
+      <h2>Security and Limited Use</h2>
+      <p>Devoza limits page-data use to the extension's user-facing inspection, design-system extraction, accessibility, asset, and export features. It does not use page data for advertising or unrelated purposes. This policy is intended to describe Devoza's compliance with the Chrome Web Store User Data Policy and its Limited Use requirements.</p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+      <p>For questions about this privacy policy or Devoza's data practices, please contact the extension developer through the support contact listed on the Chrome Web Store item.</p>
+    </div>
+
+    <footer><p>© 2026 Devoza. All rights reserved.</p></footer>
+  </div>
+</body>
+</html>
